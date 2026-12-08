@@ -1568,7 +1568,7 @@ The built-in **AI Administrator** (a tool-using agent over any cloud or local mo
 - **Fleet Skill** — built-in tool
   - Fleet Skill — Generate a portable SKILL.md of your fleet & rules for AI agents (auto-updates; MCP-discoverable)
 - **MCP Server** — built-in tool
-  - MCP Server (expose this app) — Let external AI tools (Claude Desktop, Cursor, Codex) drive FrontierStack
+  - MCP Server (expose this app) — Let external AI tools (Claude Desktop, Grok Build, Codex) drive FrontierStack
 
 ### Self-Hosted Apps
 
